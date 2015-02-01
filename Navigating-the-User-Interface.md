@@ -20,6 +20,4 @@ Progress is shown in the form of progressbars, behind each item in the list. Whe
 
 ![Messages](https://cloud.githubusercontent.com/assets/2152766/5247798/80731868-796d-11e4-98e4-361975610ab7.gif)
 
-To find out more about how Pyblish works, head over the [[Introduction to Pyblish|introduction-to-pyblish]] for more information.
-
 [pyblishpath]: http://pyblish.com
