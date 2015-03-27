@@ -11,4 +11,4 @@ A graphical frontend for Pyblish
 
 - [[Plug-in Documentation|Plug-in Documentation]]
 - [[Log Messages|Log Messages]]
-- [[Error Messages|Error Messages]]
+- [[Exception Messages|Exception Messages]]
