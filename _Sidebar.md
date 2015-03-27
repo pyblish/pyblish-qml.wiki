@@ -7,7 +7,7 @@ A graphical frontend for Pyblish
 - [[Contributing|contributing]]
 - [[FAQ|faq]]
 
-**Logging**
+**Terminal**
 
 - [[Plug-in Documentation|Plug-in Documentation]]
 - [[Log Messages|Log Messages]]
