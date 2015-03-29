@@ -7,6 +7,11 @@ A graphical frontend for Pyblish
 - [[Contributing|contributing]]
 - [[FAQ|faq]]
 
+**Usage**
+
+- [[Zen of Publishing|Zen of Publishing]]
+- [[Ordering|Ordering]]
+
 **Terminal**
 
 - [[Plug-in Documentation|Plug-in Documentation]]
