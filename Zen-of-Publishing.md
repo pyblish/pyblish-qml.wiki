@@ -1,0 +1,1 @@
+- Publishing should not alter what is being published.
