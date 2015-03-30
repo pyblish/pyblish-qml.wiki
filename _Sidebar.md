@@ -9,7 +9,7 @@ A graphical frontend for Pyblish
 
 **Usage**
 
-- [[Zen of Publishing|Zen of Publishing]]
+- [[The Zen of Pyblish|The Zen of Pyblish]]
 - [[Ordering|Ordering]]
 
 **Terminal**
