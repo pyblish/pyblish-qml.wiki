@@ -1,3 +1,5 @@
+> Note this is a draft document to be updated at a later time.
+
 Repairing is used as a means of combating failing validations, in cases where a solution is programmable.
 
 ### Example
