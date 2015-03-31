@@ -12,6 +12,7 @@ A graphical frontend for Pyblish
 - [[The Zen of Pyblish|The Zen of Pyblish]]
 - [[Ordering|Ordering]]
 - [[Repairing|Repairing]]
+- [[Versioning|Versioning]]
 
 **Terminal**
 
