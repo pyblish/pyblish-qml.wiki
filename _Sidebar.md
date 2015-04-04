@@ -2,7 +2,7 @@ A graphical frontend for Pyblish
 
 **Table of Contents**
 
-- [[Installation Guide|installation]]
+- [[Installation Guide|https://github.com/pyblish/pyblish-suite/wiki/Installation]]
 - [[User Guide|user-guide]]
 - [[Contributing|contributing]]
 - [[FAQ|faq]]
