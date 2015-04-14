@@ -41,6 +41,8 @@ A log message may be short or span multiple lines. Only the first line is visual
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/6871329/b0722da6-d499-11e4-9e0c-d97af68204db.png)
 
+<br>
+
 **Example**
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/6871170/b72ae512-d498-11e4-9af4-669f3cfa9013.png)
