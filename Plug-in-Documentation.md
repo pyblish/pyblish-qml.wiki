@@ -1,4 +1,4 @@
-Provide your users with thorough documentation of what to expect of a plug-in.
+Provide your users with thorough information of what to expect of a plug-in.
 
 <br>
 <br>
