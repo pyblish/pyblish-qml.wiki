@@ -3,20 +3,26 @@ A graphical frontend for Pyblish
 **Table of Contents**
 
 - [[Installation Guide]]
-- [[User Guide|user-guide]]
-- [[Contributing|contributing]]
-- [[FAQ|faq]]
+- [[User Guide]]
+- [[Contributing]]
+- [[FAQ]]
 
 **Usage**
 
-- [[The Zen of Pyblish|The Zen of Pyblish]]
-- [[Ordering|Ordering]]
-- [[Repairing|Repairing]]
-- [[Optional|Optional]]
-- [[Versioning|Versioning]]
+- [[The Zen of Pyblish]]
+- [[Ordering]]
+- [[Repairing]]
+- [[Optional]]
+- [[Versioning]]
 
 **Terminal**
 
-- [[Plug-in Documentation|Plug-in Documentation]]
-- [[Log Messages|Log Messages]]
-- [[Exception Messages|Exception Messages]]
+- [[Plug-in Documentation]]
+- [[Log Messages]]
+- [[Exception Messages]]
+
+**Architecture**
+
+- [[Overview]]
+- [[IPC]]
+- [[QML Module]]
