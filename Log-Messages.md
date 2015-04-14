@@ -1,4 +1,10 @@
-![image](https://cloud.githubusercontent.com/assets/2152766/6871170/b72ae512-d498-11e4-9af4-669f3cfa9013.png)
+Provide users with information about what happens during the processing of a plug-in.
+
+<br>
+<br>
+<br>
+
+# Introduction
 
 Logging is visualised by it's 5 levels of severity.
 
@@ -34,3 +40,7 @@ A log message may be short or span multiple lines. Only the first line is visual
 **Expanded version**
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/6871329/b0722da6-d499-11e4-9e0c-d97af68204db.png)
+
+**Example**
+
+![image](https://cloud.githubusercontent.com/assets/2152766/6871170/b72ae512-d498-11e4-9af4-669f3cfa9013.png)
