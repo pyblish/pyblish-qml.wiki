@@ -2,6 +2,12 @@
 
 Below are a number of guiding principles for working and developing with publishing in Pyblish.
 
+<br>
+<br>
+<br>
+
+# Guiding Principles
+
 1. Publishing is idempotent
 2. Origin is immutable
 
