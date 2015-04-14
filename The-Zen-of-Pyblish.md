@@ -1,4 +1,6 @@
-*Publishing means to validate and serialise, it doesn't create nor modify.*
+> *Pyblish is about validation and visualisation*
+
+<br>
 
 Below are a number of guiding principles for working and developing with publishing in Pyblish.
 
