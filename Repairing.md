@@ -1,12 +1,6 @@
 Provide users with programmatic repair of failed validation.
 
 <br>
-
-**Current interface**
-
-![](https://cloud.githubusercontent.com/assets/2152766/7021167/f893ebd0-dd16-11e4-9ae2-bc23b4767f98.gif)
-
-<br>
 <br>
 <br>
 
@@ -32,3 +26,7 @@ class ValidateName(...):
 When any of these are implemented, they will appear in the GUI upon a plug-in failing. Triggering them will activate your implementation.
 
 Similar to processing, repair can either return quietly, indicating success, or raise an exception with which a message may be passed to the GUI.
+
+<br>
+
+![](https://cloud.githubusercontent.com/assets/2152766/7021167/f893ebd0-dd16-11e4-9ae2-bc23b4767f98.gif)
