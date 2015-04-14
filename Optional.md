@@ -1,3 +1,11 @@
+Provide users with the ability to skip plug-ins.
+
+<br>
+<br>
+<br>
+
+# Introduction
+
 Plug-ins can be made optional by adding a particular attribute to your plug-ins.
 
 ```python
