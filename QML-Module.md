@@ -56,3 +56,25 @@ See the [/tests][tests] directory for examples on usage.
 [Tooltip]: ../blob/master/pyblish_qml/qml/Pyblish/Tooltip.qml
 [Theme]: ../blob/master/pyblish_qml/qml/Pyblish/Theme.qml
 [Utils]: ../blob/master/pyblish_qml/qml/Pyblish/Utils.qml
+
+<br>
+<br>
+<br>
+
+# Example
+
+**Ink.qml**
+
+```qml
+import QtQuick 2.3
+import Pyblish 0.1
+
+
+Rectangle {
+    color: "brown"
+
+    Ink {
+        anchors.fill: parent
+    }
+}
+```
