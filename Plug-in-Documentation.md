@@ -9,10 +9,6 @@ Provide your users with thorough information of what to expect of a plug-in.
 Pyblish QML visualises documentation per-plugin, here are some best practices for writing it along with technical information about how the data is parsed before being displayed.
 
 <br>
-
-![image](https://cloud.githubusercontent.com/assets/2152766/6870922/0e201380-d497-11e4-9dcf-2c361f23a008.png)
-
-<br>
 <br>
 <br>
 
@@ -89,3 +85,9 @@ Longer description here.
 ### Caveats
 
 As a side-effect of the above two rules, you cannot make lists or other entries that depend on newlines.
+
+<br>
+
+**Example**
+
+![image](https://cloud.githubusercontent.com/assets/2152766/6870922/0e201380-d497-11e4-9dcf-2c361f23a008.png)
