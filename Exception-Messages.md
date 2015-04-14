@@ -14,6 +14,8 @@ Contrary to [[Plug-in Documentation]], Exception Messages may get very specific 
 
 As with [[Log Messages]], the first line of the message is shown by default, subsequent lines are hidden until expanded and follow the same formatting rules as [[Plug-in Documentation]].
 
+<br>
+
 **Example**
 
 ![](https://cloud.githubusercontent.com/assets/2152766/6871170/b72ae512-d498-11e4-9af4-669f3cfa9013.png)
