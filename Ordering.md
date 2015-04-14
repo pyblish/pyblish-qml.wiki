@@ -1,5 +1,11 @@
 Control the order of execution for your plug-ins.
 
+<br>
+<br>
+<br>
+
+# Introduction
+
 Plug-ins are ordered via an inherited `order` attribute. Each type of plug-in default to a particular order which looks like this.
 
 ```yaml
