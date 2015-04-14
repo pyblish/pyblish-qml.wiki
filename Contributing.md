@@ -1,1 +1,1 @@
-Hola!
+See the main [Pyblish Contribution Page](https://github.com/pyblish/pyblish/wiki/Contributing) for more information on how you can contribute to Pyblish QML.
