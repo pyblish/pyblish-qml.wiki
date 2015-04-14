@@ -1,6 +1,16 @@
-![image](https://cloud.githubusercontent.com/assets/2152766/6870922/0e201380-d497-11e4-9dcf-2c361f23a008.png)
+Provide your users with thorough documentation of what to expect of a plug-in.
+
+<br>
+<br>
+<br>
+
+# Introduction
 
 Pyblish QML visualises documentation per-plugin, here are some best practices for writing it along with technical information about how the data is parsed before being displayed.
+
+<br>
+
+![image](https://cloud.githubusercontent.com/assets/2152766/6870922/0e201380-d497-11e4-9dcf-2c361f23a008.png)
 
 <br>
 <br>
@@ -71,6 +81,10 @@ General description
 
 Longer description here.
 ```
+
+<br>
+<br>
+<br>
 
 ### Caveats
 
