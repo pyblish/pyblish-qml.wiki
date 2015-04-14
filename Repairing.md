@@ -1,4 +1,16 @@
+Provide users with programmatic repair of failed validation.
+
+<br>
+
+**Current interface**
+
 ![](https://cloud.githubusercontent.com/assets/2152766/7021167/f893ebd0-dd16-11e4-9ae2-bc23b4767f98.gif)
+
+<br>
+<br>
+<br>
+
+# Introduction
 
 Repairing is used as a means of combating failing validations, in cases where a solution is programmable.
 
