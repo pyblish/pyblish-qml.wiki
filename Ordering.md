@@ -1,4 +1,4 @@
-Plug-ins are ordered via an inherited `order` attribute which you can override. Each type of plug-in default to a particular order which looks like this.
+Plug-ins are ordered via an inherited `order` attribute. Each type of plug-in default to a particular order which looks like this.
 
 ```yaml
 Selector: 0
