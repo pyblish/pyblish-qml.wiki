@@ -14,6 +14,7 @@ A graphical frontend for Pyblish
 - [[Repairing]]
 - [[Optional]]
 - [[Versioning]]
+- [[Identifying instances]]
 
 **Terminal**
 
