@@ -29,7 +29,11 @@ class MyValidator(...):
 
 Each level is then represented by its unique color, starting from Blue moving into Red.
 
-### Details
+<br>
+<br>
+<br>
+
+# Details
 
 A log message may be short or span multiple lines. Only the first line is visualised unless an item is expanded. Once expanded, similar rules apply to parsing as the parsing of docstring ([[See Plug-in Documentation|plug-in-documentation]]) for more information.
 
@@ -42,7 +46,9 @@ A log message may be short or span multiple lines. Only the first line is visual
 ![image](https://cloud.githubusercontent.com/assets/2152766/6871329/b0722da6-d499-11e4-9e0c-d97af68204db.png)
 
 <br>
+<br>
+<br>
 
-**Example**
+# Example
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/6871170/b72ae512-d498-11e4-9af4-669f3cfa9013.png)
