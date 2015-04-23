@@ -10,11 +10,19 @@ Exception messages are logged when exceptions are raised by plug-ins and are des
 
 Contrary to [[Plug-in Documentation]], Exception Messages may get very specific about a problem, such as naming items in a host relevant to the error, or point to a particular portion of the documentation.
 
-### Behaviour
+<br>
+<br>
+<br>
+
+# Behaviour
 
 As with [[Log Messages]], the first line of the message is shown by default, subsequent lines are hidden until expanded and follow the same formatting rules as [[Plug-in Documentation]].
 
-### Long messages
+<br>
+<br>
+<br>
+
+# Long messages
 
 If an exception message includes multiple lines, the first line will appear when collapsed and the rest will be revealed once the item is expanded.
 
@@ -29,7 +37,9 @@ And this will appear once expanded.
 > Hint: consider it good practice to include as much information as is needed here, this is where users are meant to go for specifics about what to do about a particular problem.
 
 <br>
+<br>
+<br>
 
-**Example**
+# Example
 
 ![](https://cloud.githubusercontent.com/assets/2152766/6871170/b72ae512-d498-11e4-9af4-669f3cfa9013.png)
