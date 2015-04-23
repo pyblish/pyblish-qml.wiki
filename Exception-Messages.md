@@ -14,6 +14,20 @@ Contrary to [[Plug-in Documentation]], Exception Messages may get very specific 
 
 As with [[Log Messages]], the first line of the message is shown by default, subsequent lines are hidden until expanded and follow the same formatting rules as [[Plug-in Documentation]].
 
+### Long messages
+
+If an exception message includes multiple lines, the first line will appear when collapsed and the rest will be revealed once the item is expanded.
+
+```python
+raise ValidationError("""This is a long message
+
+And this will appear once expanded.
+
+""")
+```
+
+> Hint: consider it good practice to include as much information as is needed here, this is where users are meant to go for specifics about what to do about a particular problem.
+
 <br>
 
 **Example**
