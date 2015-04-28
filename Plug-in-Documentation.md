@@ -14,7 +14,7 @@ Pyblish QML visualises documentation per-plugin, here are some best practices fo
 
 # Purpose
 
-The following are some guide-lines to adhere to when writing documentation for your plug-in, but are in no way mandatory nor have any effect on the operation of Pyblish or Pyblish QML.
+The following are some guidelines to adhere to when writing documentation for your plug-in, but are in no way mandatory nor have any effect on the operation of Pyblish or Pyblish QML.
 
 1. Provide a general understanding of what the plug-in is doing.
 2. In case of a validator, propose general solutions and best-practices for how to avoid failing.
