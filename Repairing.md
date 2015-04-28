@@ -4,7 +4,7 @@ Provide users with programmatic repair of failed validation.
 <br>
 <br>
 
-# Introduction
+### Introduction
 
 Repairing is used as a means of combating failing validations, in cases where a solution is programmable.
 
