@@ -4,7 +4,7 @@ Provide your users with thorough information of what to expect of a plug-in.
 <br>
 <br>
 
-# Introduction
+### Introduction
 
 Pyblish QML visualises documentation per-plugin, here are some best practices for writing it along with technical information about how the data is parsed before being displayed.
 
@@ -12,7 +12,7 @@ Pyblish QML visualises documentation per-plugin, here are some best practices fo
 <br>
 <br>
 
-# Purpose
+### Purpose
 
 The following are some guidelines to adhere to when writing documentation for your plug-in, but are in no way mandatory nor have any effect on the operation of Pyblish or Pyblish QML.
 
@@ -24,7 +24,7 @@ The following are some guidelines to adhere to when writing documentation for yo
 <br>
 <br>
 
-# Behaviour
+### Behaviour
 
 Documentation is taken from the `__doc__` member of your plug-in class.
 
@@ -51,7 +51,7 @@ If a line should be too long to display in the GUI, the end of it is elided.
 <br>
 <br>
 
-# Parsing
+### Parsing
 
 Before showing the docstring, it is parsed. Parsing is currently very straightforward and operates on two rules.
 
@@ -84,7 +84,7 @@ Longer description here.
 <br>
 <br>
 
-# Caveats
+### Caveats
 
 As a side-effect of the above two rules, you cannot make lists or other entries that depend on newlines.
 
@@ -92,6 +92,6 @@ As a side-effect of the above two rules, you cannot make lists or other entries 
 <br>
 <br>
 
-# Example
+### Example
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/6870922/0e201380-d497-11e4-9dcf-2c361f23a008.png)
