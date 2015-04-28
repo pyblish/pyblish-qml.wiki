@@ -4,7 +4,7 @@ Control the order of execution for your plug-ins.
 <br>
 <br>
 
-# Introduction
+### Introduction
 
 Plug-ins are ordered via an inherited `order` attribute. Each type of plug-in default to a particular order which looks like this.
 
@@ -16,6 +16,10 @@ Conform: 3
 ```
 
 You can find their attribute in the [API documentation](http://docs.pyblish.com/en/latest/#pyblish.plugin.Selector) too.
+
+<br>
+<br>
+<br>
 
 ### Usage
 
