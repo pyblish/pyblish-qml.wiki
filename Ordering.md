@@ -27,7 +27,6 @@ By incrementing the order, you can offset how they are sorted and executed.
 
 ```python
 class ValidateAfter(pyblish.api.Validator):
-   ...
    order = pyblish.api.Validator.order + 0.5
 ```
 
@@ -37,15 +36,12 @@ You could then extend upon this with something like.
 
 ```python
 class ValidateFirst(pyblish.api.Validator):
-   ...
    order = pyblish.api.Validator.order + 0
 
 class ValidateSecond(pyblish.api.Validator):
-   ...
    order = pyblish.api.Validator.order + 0.1
 
 class ValidateThird(pyblish.api.Validator):
-   ...
    order = pyblish.api.Validator.order + 0.2
 ```
 
@@ -53,7 +49,6 @@ However, keep in mind that the order attribute is global and includes all plug-i
 
 ```python
 class ValidateSecond(pyblish.api.Validator):
-   ...
    order = 6
 ```
 
