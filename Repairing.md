@@ -1,5 +1,7 @@
 Provide users with programmatic repair of failed validation.
 
+> Repair is implemented on a provisional basis. Discuss [here](https://github.com/pyblish/pyblish-qml/issues/37).
+
 <br>
 <br>
 <br>
