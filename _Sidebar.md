@@ -9,7 +9,6 @@ A graphical frontend for Pyblish
 
 **Usage**
 
-- [[The Zen of Pyblish]]
 - [[Ordering]]
 - [[Repairing]]
 - [[Optional]]
