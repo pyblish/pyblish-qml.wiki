@@ -9,6 +9,7 @@ A graphical frontend for Pyblish
 
 **Usage**
 
+- [[Data]]
 - [[Ordering]]
 - [[Optional]]
 - [[Versioning]]
