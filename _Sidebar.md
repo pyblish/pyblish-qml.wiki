@@ -10,7 +10,6 @@ A graphical frontend for Pyblish
 **Usage**
 
 - [[Ordering]]
-- [[Repairing]]
 - [[Optional]]
 - [[Versioning]]
 - [[Identifying instances]]
